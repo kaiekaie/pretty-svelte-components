@@ -1,7 +1,8 @@
 <!-- src/lib/components/TextInput.svelte -->
 <script lang="ts">
-    import EyeClosed from "./icons/EyeClosed.svelte";
-    import EyeOpen from "./icons/EyeOpen.svelte";
+	import type { FullAutoFill } from "svelte/elements";
+	import EyeClosed from "./icons/EyeClosed.svelte";
+	import EyeOpen from "./icons/EyeOpen.svelte";
 
   // Svelte 5: use $props() for component props, with types and $bindable for two-way binding
   let {
@@ -23,7 +24,7 @@
     label: string;
     value?: string;
     placeholder?: string;
-    autocomplete?: string;
+    autocomplete?: FullAutoFill;
     error?: string | null;
     touched?: boolean;
     ariaDescribedby?: string;
@@ -52,7 +53,7 @@
     <button
       type="button"
       tabindex="-1"
-      class="absolute right-3 top-[41%] -translate-y-1/2 text-gray-400 hover:text-gray-700 focus:outline-none"
+      class="absolute right-3 top-[41%] cursor-pointer -translate-y-1/2 text-gray-400 hover:text-gray-700 focus:outline-none"
       onmousedown={() => (showPassword = true)}
       onmouseup={() => (showPassword = false)}
       onmouseleave={() => (showPassword = false)}

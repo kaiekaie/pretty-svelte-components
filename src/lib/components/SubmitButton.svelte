@@ -18,7 +18,7 @@
 
 <button
   type="submit"
-  class={className + ' w-full rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 px-4 py-3 font-bold text-white shadow-lg transition hover:from-blue-600 hover:to-blue-700 disabled:cursor-not-allowed disabled:opacity-60'}
+  class={className + ' cursor-pointer w-full rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 px-4 py-3 font-bold text-white shadow-lg transition hover:from-blue-600 hover:to-blue-700 disabled:cursor-not-allowed disabled:opacity-60'}
   disabled={disabled}
 >
   {#if loading}
